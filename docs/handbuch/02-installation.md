@@ -18,11 +18,11 @@ Einen Build-Schritt, eine Datenbank oder Docker braucht die Tafelrunde nicht.
 1. **Node.js installieren.** Auf [nodejs.org](https://nodejs.org) die
    LTS-Fassung für macOS laden und das Installationsprogramm durchklicken.
 2. **Die Tafelrunde holen.** Auf der
-   [GitHub-Seite](https://github.com/PBaumfalk/jedi-council) über
+   [GitHub-Seite](https://github.com/PBaumfalk/tafelrunde) über
    **Code → Download ZIP** laden und entpacken, zum Beispiel in den Ordner
    *Dokumente*. Wer Git hat, nimmt stattdessen:
    ```
-   git clone https://github.com/PBaumfalk/jedi-council.git tafelrunde
+   git clone https://github.com/PBaumfalk/tafelrunde.git
    ```
 3. **Terminal öffnen** (Spotlight: ⌘ Leertaste, „Terminal“) und in den
    Ordner wechseln. Am einfachsten tippen Sie `cd ` mit Leerzeichen und ziehen

@@ -55,7 +55,7 @@ Konfiguration bearbeiten) den Block von der Einstellungsseite einfügen:
   "mcpServers": {
     "tafelrunde": {
       "command": "node",
-      "args": ["/Pfad/zu/jedi-council/bin/tafelrunde-mcp.mjs"],
+      "args": ["/Pfad/zu/tafelrunde/bin/tafelrunde-mcp.mjs"],
       "env": { "TAFEL_URL": "http://127.0.0.1:4747", "TAFEL_API_KEY": "tr_…" }
     }
   }

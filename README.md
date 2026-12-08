@@ -2,7 +2,7 @@
 
 # Tafelrunde
 
-[![Tests](https://github.com/PBaumfalk/jedi-council/actions/workflows/ci.yml/badge.svg)](https://github.com/PBaumfalk/jedi-council/actions/workflows/ci.yml)
+[![Tests](https://github.com/PBaumfalk/tafelrunde/actions/workflows/ci.yml/badge.svg)](https://github.com/PBaumfalk/tafelrunde/actions/workflows/ci.yml)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-blue.svg)](LICENSE)
 [![Node ≥ 20.6](https://img.shields.io/badge/Node-%E2%89%A5%2020.6-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![Claude · ChatGPT · Gemini](https://img.shields.io/badge/Modell-Claude%20%C2%B7%20ChatGPT%20%C2%B7%20Gemini-d8b26a)](docs/handbuch/02-installation.md#modell-verbinden)
@@ -109,7 +109,7 @@ im Netz nicht.
 <summary><strong>🖥️ Für IT und Entwicklung</strong></summary>
 
 ```
-git clone https://github.com/PBaumfalk/jedi-council.git tafelrunde
+git clone https://github.com/PBaumfalk/tafelrunde.git
 cd tafelrunde
 npm install
 cp .env.example .env   # optional: ANTHROPIC_API_KEY, TAFEL_PROVIDER, PORT …
