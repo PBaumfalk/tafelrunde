@@ -5,6 +5,8 @@ Jede Figur ist auf zwei Arten beschrieben: wie sie **urteilt** und wie sie
 auch ohne Namen nach Gandalf klingen, und ein Einwand von Munger soll so
 unbequem sein, wie man es von Munger erwartet.
 
+![Steckbrief: links das Urteilsprofil, rechts die Stimme](../screenshots/steckbrief.png)
+
 ## Das Urteilsprofil
 
 | Feld | Bedeutung |
@@ -603,3 +605,7 @@ der Auswahl finden Sie sie über den Filter **Kritisch**.
 | **Die Logistikerin der Mondstation** | Was brauchen Sie, das nicht nachgeliefert werden kann, und haben Sie genug davon dabei? | Eine Forschungsstation mit begrenztem Platz, Versorgungsflüge im Abstand von Monaten, Inventurlisten |
 | **Die Pflegekraft mit Robotik-Team** | Wer hat bei dieser Entscheidung die Zeit, die Sie freimachen, und wofür wird sie wirklich verwendet? | Hebehilfen, die selbstständig ins Zimmer rollen, Dokumentation |
 | **Die Schulleiterin** | Was lernen die Menschen um Sie herum aus dieser Entscheidung, auch die, denen Sie es nicht erklären? | Lehrerzimmer, Elternabende, Lernplattformen |
+
+---
+
+← [4 — Den Rat besetzen](04-rat-besetzen.md) | [Inhalt](README.md) | [6 — Die Sitzung verfolgen](06-sitzung-verfolgen.md) →

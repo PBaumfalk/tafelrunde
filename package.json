@@ -1,8 +1,9 @@
 {
   "name": "tafelrunde",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "private": true,
   "description": "Tafelrunde – ein persönlicher Beirat, der debattiert und beschließt.",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "start": "node --env-file-if-exists=.env server.mjs",

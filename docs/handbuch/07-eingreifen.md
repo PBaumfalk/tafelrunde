@@ -36,3 +36,7 @@ Wirkung jeder Einwurf hatte.
 | Vertiefen | Eine oder zwei zusätzliche Runden am härtesten Streitpunkt |
 | Anhalten | Stoppt sofort. Der laufende Beitrag wird verworfen, nicht gespeichert |
 | Fortsetzen | Setzt eine angehaltene oder unterbrochene Sitzung genau dort fort |
+
+---
+
+← [6 — Die Sitzung verfolgen](06-sitzung-verfolgen.md) | [Inhalt](README.md) | [8 — Der Beschluss](08-beschluss.md) →

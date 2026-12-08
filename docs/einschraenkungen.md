@@ -3,8 +3,9 @@
 - **Ein Nutzer.** Es gibt keine Konten. Wer den Server erreicht, sieht alle
   Sitzungen. Für mehrere Personen braucht es getrennte Instanzen mit eigenem
   `TAFEL_DATA_DIR`.
-- **Sitzungen löschen** geht nur über die Datei in `data/sessions/`. Die API
-  kennt `DELETE /api/sessions/<id>`, die Oberfläche hat dafür noch keinen Knopf.
+- **Zugang im Netz nur mit Token.** Mit `HOST=0.0.0.0` und ohne `TAFEL_TOKEN`
+  startet der Server trotzdem und warnt nur. Dann ist er für jedes Gerät im Netz
+  offen.
 - **Siezen für alle.** Auch fiktive Figuren wie Ernie oder Pippi siezen. Ein
   Duzen ist nicht vorgesehen.
 - **Alte Sitzungen** behalten die Profile vom Zeitpunkt ihres Starts. Neue

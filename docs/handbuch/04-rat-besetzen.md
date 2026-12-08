@@ -20,6 +20,8 @@ Mitglied wieder vom Tisch.
 
 ### Der Steckbrief
 
+![Steckbrief von Gandalf: Leitfrage, wie er urteilt und wie er klingt](../screenshots/steckbrief.png)
+
 Der Steckbrief zeigt eine Figur auf einem Blatt: Porträt, Art (historisch,
 zeitgenössisch, fiktiv, Unternehmer, kritische Stimme), Lebensdaten oder Werk
 und die Leitfrage, mit der sie jede Entscheidung prüft. Darunter steht, wie sie
@@ -71,3 +73,7 @@ speichern.
 - **Drei bis fünf.** Mehr Mitglieder kosten mehr und machen die Debatte
   unübersichtlich. Mehr als sieben Sitze sind nicht möglich. Ein Vorschlag des
   Vorsitzes hat höchstens fünf.
+
+---
+
+← [3 — Die erste Beratung](03-erste-beratung.md) | [Inhalt](README.md) | [5 — Figuren und Stimmen](05-figuren-und-stimmen.md) →

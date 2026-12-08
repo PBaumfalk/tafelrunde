@@ -5,24 +5,62 @@ ihn im Browser.
 
 ## Voraussetzungen
 
-- [Node.js](https://nodejs.org) ab Version 20.6 (empfohlen: 24)
-- ein Zugang zu Claude: entweder ein lokal angemeldetes
-  [Claude Code](https://claude.com/claude-code) oder ein API-Schlüssel von
-  Anthropic
+| Was | Wofür |
+| --- | --- |
+| [Node.js](https://nodejs.org) ab Version 20.6 (empfohlen: 24) | Der Server der Tafelrunde |
+| Ein aktueller Browser (Chrome, Edge, Safari oder Firefox) | Die Oberfläche |
+| Ein Zugang zu einem Sprachmodell | Claude, ChatGPT oder Gemini, siehe unten |
 
-## Starten
+Einen Build-Schritt, eine Datenbank oder Docker braucht die Tafelrunde nicht.
 
-Im Terminal im Projektordner:
+## a) Auf dem Mac
 
-```
-npm install
-npm start
-```
+1. **Node.js installieren.** Auf [nodejs.org](https://nodejs.org) die
+   LTS-Fassung für macOS laden und das Installationsprogramm durchklicken.
+2. **Die Tafelrunde holen.** Auf der
+   [GitHub-Seite](https://github.com/PBaumfalk/jedi-council) über
+   **Code → Download ZIP** laden und entpacken, zum Beispiel in den Ordner
+   *Dokumente*. Wer Git hat, nimmt stattdessen:
+   ```
+   git clone https://github.com/PBaumfalk/jedi-council.git tafelrunde
+   ```
+3. **Terminal öffnen** (Spotlight: ⌘ Leertaste, „Terminal“) und in den
+   Ordner wechseln. Am einfachsten tippen Sie `cd ` mit Leerzeichen und ziehen
+   den Ordner aus dem Finder ins Terminalfenster. Dann Enter.
+4. **Starten:**
+   ```
+   npm install
+   npm start
+   ```
+   Das Terminal meldet `Tafelrunde läuft auf http://127.0.0.1:4747`.
+5. Im Browser **http://127.0.0.1:4747** öffnen. Es erscheint
+   **Willkommen am Tisch** (siehe unten).
 
-Dann im Browser **http://127.0.0.1:4747** öffnen. Einen Build-Schritt gibt es
-nicht.
+Das Terminalfenster bleibt offen, solange die Tafelrunde läuft. Strg+C beendet
+sie. Wie sie nach dem Anmelden von selbst startet, steht in
+[Kapitel 15](15-sicherung-und-betrieb.md#dauerhaft-laufen-lassen-macos).
+
+## b) Auf dem Windows-PC
+
+1. Node.js von [nodejs.org](https://nodejs.org) installieren
+   (Standardeinstellungen übernehmen).
+2. Die Tafelrunde wie beim Mac als ZIP laden und entpacken.
+3. Im entpackten Ordner mit der rechten Maustaste **Im Terminal öffnen**
+   wählen und eingeben:
+   ```
+   npm install
+   npm start
+   ```
+4. Im Browser **http://127.0.0.1:4747** öffnen.
+
+Auf Windows funktionieren Claude über API-Schlüssel und ein angemeldetes
+Claude Code. Die Anmeldeknöpfe für ChatGPT und Gemini gibt es nur auf dem
+Mac. Unter Windows melden Sie sich vorher selbst im Terminal an (`codex login`
+bzw. `gemini`). Die Tafelrunde wird auf dem Mac entwickelt und getestet.
 
 ## Modell verbinden
+
+![Willkommen am Tisch: Modellwahl](../screenshots/modellwahl.png)
 
 Beim ersten Start öffnet sich die Seite **Willkommen am Tisch**. Dort wählen
 Sie, welches Modell Ihren Beirat antreibt. Zur Wahl stehen:
@@ -56,6 +94,8 @@ Tafelrunde jede Antwort auf die richtige Form und fragt bei Fehlern einmal
 nach; das ist etwas weniger verlässlich als bei Claude und ChatGPT, die die
 Form selbst einhalten.
 
+### Automatische Wahl (für IT)
+
 Ohne gespeicherte Wahl sucht der Server beim Start selbst einen Anbieter (`TAFEL_PROVIDER=auto`):
 
 1. Ist ein **API-Schlüssel** gesetzt, nutzt er die Anthropic API.
@@ -78,26 +118,9 @@ Alle Einstellungen stehen in [docs/konfiguration.md](../konfiguration.md).
 
 ## Raum wählen
 
-Ganz oben auf der Seite **Einstellungen** wählen Sie, wo Ihr Beirat tagt:
-
-| Raum | Ort |
-| --- | --- |
-| Tafelrunde | Gewölbesaal bei Kerzenlicht (Standard) |
-| Vorstandsetage | Konferenzsaal über der Stadt zur blauen Stunde |
-| Kommandobrücke | Brücke eines Sternenschiffs vor einem Nebel |
-| Besprechungsraum | Büro am späten Nachmittag |
-| Kaffeehausrunde | Altes Kaffeehaus an einem Regenabend |
-| Rat im Elbental | Ratsterrasse in einem verborgenen Tal |
-| Heldenquartier | Lagebesprechung im Hauptquartier über der Stadt |
-| Kapitänskajüte | Achterkajüte eines Dreimasters bei Mondlicht |
-| Kammerberatung | Beratungszimmer eines alten Gerichts |
-
-Der Raum wechselt sofort und ändert Raumbild, Tisch, Farben, Schrift, Papier
-und Siegel des Beschlusses sowie einige Wörter („Worüber soll Ihre Kammer
-beraten?“, „Kammer einberufen“). Auf die Beratung selbst hat er keinen
-Einfluss: Mitglieder, Ablauf und Text an das Modell bleiben gleich. Die Wahl
-steht in `data/settings.json` als `theme` und gilt für alle Geräte, die auf
-diesen Server zugreifen.
+Wo Ihr Beirat tagt, wählen Sie unter **Einstellungen → Raum**: vom
+Gewölbesaal bei Kerzenlicht über die Kommandobrücke bis zur Kammerberatung.
+Alle neun Räume im Bild zeigt [Kapitel 14](14-raeume-und-einstellungen.md).
 
 ## Vom Telefon aus
 
@@ -108,10 +131,19 @@ HOST=0.0.0.0 TAFEL_TOKEN=ein-langes-geheimnis npm start
 ```
 
 Auf dem Telefon öffnen Sie einmal `http://<rechner-ip>:4747/?token=ein-langes-geheimnis`.
-Der Browser merkt sich den Zugang für ein Jahr. Ohne Token verweigert der Server
-den Zugriff von außen.
+Der Browser merkt sich den Zugang für ein Jahr.
+
+> **Wichtig:** Setzen Sie bei `HOST=0.0.0.0` immer `TAFEL_TOKEN`. Ohne Token
+> startet der Server trotzdem und warnt nur im Terminal. Dann kann jedes Gerät
+> im WLAN Ihre Sitzungen lesen.
 
 ## Aktualisieren
 
-Neue Fassung holen, `npm install` ausführen und den Server neu starten. Laufende
+Neue Fassung holen (`git pull` oder das ZIP erneut laden und den Ordner `data/`
+hinüberkopieren), `npm install` ausführen und den Server neu starten. Laufende
 Sitzungen setzen Sie danach mit **Fortsetzen** fort. Es geht nichts verloren.
+Sicherung und Umzug beschreibt [Kapitel 15](15-sicherung-und-betrieb.md).
+
+---
+
+← [1 — Was ist der Rat?](01-was-ist-der-rat.md) | [Inhalt](README.md) | [3 — Die erste Beratung](03-erste-beratung.md) →

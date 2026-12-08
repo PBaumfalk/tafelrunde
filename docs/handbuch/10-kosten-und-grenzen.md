@@ -15,6 +15,12 @@ typische Sitzungen nach Listenpreis zwischen 0,80 und 2,50 USD:
 Mit dem Anbieter **Claude Code** zeigt die Oberfläche denselben Listenpreis. Die
 Abrechnung läuft dann über Ihr Claude-Konto.
 
+Mit **ChatGPT** oder **Gemini** ist der angezeigte Betrag ein Richtwert nach
+Claude-Listenpreis, damit Kostenlimit und Obergrenze weiter greifen.
+Abgerechnet wird über Ihr Abo, das eigene Nutzungsgrenzen hat. Eine echte
+Beratung mit ChatGPT kam zum Beispiel auf 10 Aufrufe, 3,3 Minuten und einen
+Richtwert von 0,51 $.
+
 ## Grenzen je Sitzung
 
 Beim Einberufen legen Sie fest:
@@ -57,3 +63,7 @@ Jeder Modellaufruf ist ein eigener Schritt. Gespeichert wird erst, wenn er
 erfolgreich war. Ein Netzfehler, ein Klick auf **Anhalten** oder ein
 Serverneustart verliert nur den laufenden Schritt. **Fortsetzen** wiederholt
 genau diesen, ohne doppelte Beiträge. Neuladen der Seite kostet nichts.
+
+---
+
+← [9 — Protokoll und Überprüfung](09-protokoll.md) | [Inhalt](README.md) | [11 — Datenschutz](11-datenschutz.md) →

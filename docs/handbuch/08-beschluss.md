@@ -66,3 +66,7 @@ Kommt nach dem Beschluss eine neue Information, geben Sie sie wie einen
 Einwurf ein. Der Rat berät dann erneut. Der alte Beschluss bleibt sichtbar und
 ist als **ersetzt** markiert. „Vertiefen“ geht nach dem Beschluss nicht mehr;
 dafür braucht der Rat eine neue Information.
+
+---
+
+← [7 — Eingreifen](07-eingreifen.md) | [Inhalt](README.md) | [9 — Protokoll und Überprüfung](09-protokoll.md) →

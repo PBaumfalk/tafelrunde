@@ -65,3 +65,7 @@ Ein Rat wird nur besser, wenn Sie wissen, wann er danebenlag. Nach ein paar
 Monaten sehen Sie, welche Besetzungen für welche Fragen taugen. Und wenn Sie
 später eine ähnliche Lage schildern, zeigt Tafelrunde den früheren Beschluss
 samt Ihrem Eintrag, wie es ausging. So lernen Sie aus dem, was damals galt.
+
+---
+
+← [8 — Der Beschluss](08-beschluss.md) | [Inhalt](README.md) | [10 — Kosten und Grenzen](10-kosten-und-grenzen.md) →

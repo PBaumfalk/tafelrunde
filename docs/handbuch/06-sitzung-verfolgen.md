@@ -57,3 +57,7 @@ Auf schmalen Bildschirmen steht der Tisch über dem Verlauf. Strittiges,
 Meinungen, Vorschläge und Verbrauch öffnen Sie über das Symbol oben rechts. Auf
 Android-Telefonen vibriert das Gerät kurz bei jedem neuen Beitrag und dreimal
 beim Beschluss. iPhones unterstützen das im Browser nicht.
+
+---
+
+← [5 — Figuren und Stimmen](05-figuren-und-stimmen.md) | [Inhalt](README.md) | [7 — Eingreifen](07-eingreifen.md) →

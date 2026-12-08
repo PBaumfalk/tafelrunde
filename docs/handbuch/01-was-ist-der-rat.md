@@ -8,6 +8,8 @@ prüfen, eine private Weichenstellung.
 Der Rat redet nicht durcheinander. Er folgt einem festen Ablauf, damit am Ende
 eine brauchbare Empfehlung steht und kein Stimmengewirr.
 
+![Der runde Tisch: Jede Linie ist ein Beitrag, der auf einen anderen antwortet](../screenshots/saal.png)
+
 ## Grundbegriffe
 
 ### Vorsitz
@@ -77,3 +79,7 @@ Ihre Lage ─▶ Verdichtung ─▶ (Rückfrage) ─▶ Ersteinschätzungen ─�
                                                  ▲                  │
                                                  └── Ihr Einwurf ◀──┘  jederzeit
 ```
+
+---
+
+[Inhalt](README.md) | [2 — Installation und Modell](02-installation.md) →

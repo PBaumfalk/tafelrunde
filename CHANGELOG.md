@@ -3,6 +3,31 @@
 Alle nennenswerten Änderungen an Tafelrunde (bis 1.0.0: Jedi-Council).
 Versionen folgen [Semantic Versioning](https://semver.org/lang/de/).
 
+## [2.4.1] – 2026-12-08
+
+### Dokumentation
+- Handbuch im Aufbau der übrigen Baumfalk-Projekte: Lesepfade „Für wen welches
+  Kapitel“, Schnelleinstieg in fünf Schritten, Navigation zwischen allen
+  Kapiteln, Abschnitte für die IT gekennzeichnet
+- Neu: Kapitel 14 „Räume und Einstellungen“ mit allen neun Räumen im Bild und
+  Kapitel 15 „Sicherung und Betrieb“ (Sichern, Umzug, mehrere Instanzen,
+  Zugriff im Netz, Autostart auf dem Mac, Fehlersuche)
+- Installation für Mac und Windows Schritt für Schritt, häufige Fragen zu
+  Modellwahl, Abo-Kosten, Mandatsbezug, Telefon und MCP ergänzt
+- Neue Bildschirmfotos: Modellwahl, Raumwahl, Steckbrief, Schnittstellen und
+  die Beispielsitzung in allen neun Räumen
+- README mit Testanzeige, Installation für Mac, Windows, Telefon und IT,
+  Räume-Galerie und erweitertem Abschnitt Datenschutz und Sicherheit
+
+### Behoben
+- Doku behauptete, ohne `TAFEL_TOKEN` verweigere der Server den Zugriff aus
+  dem Netz. Tatsächlich warnt er nur. Handbuch, Konfiguration und
+  Einschränkungen sagen das jetzt richtig
+
+### Neu
+- Lizenz MIT (`LICENSE`), Vorlage `.env.example`, GitHub-Workflow für
+  `npm test` und `npm run test:e2e`
+
 ## [2.4.0] – 2026-12-06
 
 ### Neu

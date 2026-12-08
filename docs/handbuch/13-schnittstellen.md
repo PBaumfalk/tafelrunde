@@ -1,4 +1,4 @@
-# 13 — Schnittstellen: MCP und REST-API
+# 13 — Schnittstellen: MCP und REST-API (für IT)
 
 Tafelrunde lässt sich auch aus anderen Programmen bedienen:
 
@@ -13,6 +13,8 @@ die Obergrenze je Sitzung, „Namen schützen“. Jede Beratung erscheint wie
 gewohnt im Saal und lässt sich dort live verfolgen.
 
 ## Schlüssel erzeugen
+
+![Einstellungen → Schnittstellen: Schlüssel und Webhooks](../screenshots/schnittstellen.png)
 
 1. **Einstellungen** öffnen, nach unten zu **Schnittstellen**.
 2. Unter „Neuer Schlüssel für“ einen Namen eintragen, etwa „Claude Code am
@@ -178,3 +180,7 @@ zurückübersetzt. Tragen Sie nur Adressen ein, denen Sie diese Inhalte anvertra
   Oberfläche. Geben Sie Schlüssel nicht weiter und ziehen Sie unbenutzte zurück.
 - Was über die Schnittstellen hineinkommt, geht wie Ihre eigenen Eingaben an
   den eingerichteten Modellanbieter.
+
+---
+
+← [12 — Häufige Fragen](12-haeufige-fragen.md) | [Inhalt](README.md) | [14 — Räume und Einstellungen](14-raeume-und-einstellungen.md) →

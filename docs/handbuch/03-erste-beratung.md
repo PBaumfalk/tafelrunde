@@ -75,3 +75,7 @@ der Vorsitz und schreibt den Beschluss ([Kapitel 8](08-beschluss.md)).
 
 Unter **Zum Ausprobieren** auf der Startseite liegt eine aufgezeichnete
 Beispielsitzung. Sie kostet nichts und zeigt den ganzen Ablauf.
+
+---
+
+← [2 — Installation und Modell](02-installation.md) | [Inhalt](README.md) | [4 — Den Rat besetzen](04-rat-besetzen.md) →
