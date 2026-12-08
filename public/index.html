@@ -3,38 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f3f4f7">
-  <title>Jedi-Council</title>
+  <meta name="theme-color" content="#120e0b">
+  <title>Tafelrunde</title>
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <script>
-    // Thema vor dem ersten Zeichnen setzen, damit nichts aufblitzt.
-    (function () {
-      var t = localStorage.getItem('jc-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      document.documentElement.dataset.theme = t;
-    })();
-  </script>
-  <link rel="preload" href="/fonts/bricolage-grotesque-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{var r=localStorage.getItem('tafel-raum');if(r&&r!=='tafel')document.documentElement.dataset.theme=r}catch(e){}</script>
   <link rel="stylesheet" href="/app.css">
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt</a>
   <nav class="rail" aria-label="Hauptnavigation">
-    <a class="rail-mark" href="#/" aria-label="Jedi-Council, Startseite">
-      <svg viewBox="0 0 32 22" width="30" height="21" aria-hidden="true"><path d="M3 19a13 13 0 0 1 26 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity=".35"/><circle cx="5" cy="12" r="2.4" fill="currentColor" opacity=".55"/><circle cx="10.2" cy="6.4" r="2.4" fill="currentColor" opacity=".55"/><circle cx="16" cy="4.4" r="2.6" fill="currentColor"/><circle cx="21.8" cy="6.4" r="2.4" fill="currentColor" opacity=".55"/><circle cx="27" cy="12" r="2.4" fill="currentColor" opacity=".55"/></svg>
+    <a class="rail-mark" href="#/" aria-label="Tafelrunde, Startseite">
+      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="10.5" fill="currentColor" opacity=".22"/><circle cx="20" cy="20" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="20" cy="20" r="2.6" fill="currentColor"/><g fill="currentColor"><circle cx="20" cy="4.5" r="2.6"/><circle cx="33.4" cy="12.3" r="2.6"/><circle cx="33.4" cy="27.7" r="2.6"/><circle cx="20" cy="35.5" r="2.6"/><circle cx="6.6" cy="27.7" r="2.6"/><circle cx="6.6" cy="12.3" r="2.6"/></g></svg>
     </a>
-    <a class="rail-link" href="#/" data-nav="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 19a8.5 8.5 0 0 1 17 0"/><circle cx="5" cy="11.5" r="1.6"/><circle cx="9" cy="6.8" r="1.6"/><circle cx="15" cy="6.8" r="1.6"/><circle cx="19" cy="11.5" r="1.6"/><path d="M9 19h6"/></svg><span>Saal</span></a>
+    <a class="rail-link" href="#/" data-nav="/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><circle cx="12" cy="3.5" r="1.4"/><circle cx="19.4" cy="7.8" r="1.4"/><circle cx="19.4" cy="16.2" r="1.4"/><circle cx="12" cy="20.5" r="1.4"/><circle cx="4.6" cy="16.2" r="1.4"/><circle cx="4.6" cy="7.8" r="1.4"/></svg><span>Saal</span></a>
     <a class="rail-link" href="#/neu" data-nav="/neu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></svg><span>Einberufen</span></a>
-    <a class="rail-link" href="#/einrichtung" data-nav="/einrichtung" id="nav-setup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg><span>Modell</span></a>
-    <span class="rail-spacer"></span>
-    <button class="rail-link theme-toggle" type="button" data-theme-toggle aria-label="Helles oder dunkles Thema"><svg viewBox="0 0 24 24" aria-hidden="true" class="i-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="i-moon"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg><span>Thema</span></button>
+    <a class="rail-link" href="#/einrichtung" data-nav="/einrichtung" id="nav-setup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg><span>Einstellungen</span></a>
   </nav>
   <main id="main" class="main" tabindex="-1"></main>
   <nav class="tabbar" aria-label="Hauptnavigation">
-    <a class="rail-link" href="#/" data-nav="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 19a8.5 8.5 0 0 1 17 0"/><circle cx="5" cy="11.5" r="1.6"/><circle cx="9" cy="6.8" r="1.6"/><circle cx="15" cy="6.8" r="1.6"/><circle cx="19" cy="11.5" r="1.6"/><path d="M9 19h6"/></svg><span>Saal</span></a>
+    <a class="rail-link" href="#/" data-nav="/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><circle cx="12" cy="3.5" r="1.4"/><circle cx="19.4" cy="7.8" r="1.4"/><circle cx="19.4" cy="16.2" r="1.4"/><circle cx="12" cy="20.5" r="1.4"/><circle cx="4.6" cy="16.2" r="1.4"/><circle cx="4.6" cy="7.8" r="1.4"/></svg><span>Saal</span></a>
     <a class="rail-link" href="#/neu" data-nav="/neu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></svg><span>Einberufen</span></a>
-    <a class="rail-link" href="#/einrichtung" data-nav="/einrichtung"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg><span>Modell</span></a>
-    <button class="rail-link theme-toggle" type="button" data-theme-toggle aria-label="Helles oder dunkles Thema"><svg viewBox="0 0 24 24" aria-hidden="true" class="i-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="i-moon"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg><span>Thema</span></button>
+    <a class="rail-link" href="#/einrichtung" data-nav="/einrichtung"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg><span>Einstellungen</span></a>
   </nav>
   <div id="toast" role="status" aria-live="polite"></div>
   <script type="module" src="/app.js"></script>

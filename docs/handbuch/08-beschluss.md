@@ -5,6 +5,11 @@ voraussichtlich nicht mehr ändert, ein kleiner Versuch billiger ist als weitere
 Reden, das Rundenlimit erreicht ist oder 85 Prozent des Kostenlimits verbraucht
 sind. Sie können den Beschluss auch selbst verlangen.
 
+![Beschluss](../screenshots/beschluss.png)
+
+Der Beschluss erscheint über dem Verlauf als Pergament mit Wachssiegel. Trifft
+er während der Sitzung ein, rollt das Blatt sich auf und das Siegel schlägt auf.
+
 ## Was im Beschluss steht
 
 Ganz oben steht die **Empfehlung** in einem Satz, daneben die **Zuversicht**
@@ -23,10 +28,30 @@ Ganz oben steht die **Empfehlung** in einem Satz, daneben die **Zuversicht**
 | Überprüfen | Wann und woran Sie prüfen, ob es richtig war |
 | Der kleine Versuch | Ein billiger Test, bevor Sie sich festlegen |
 | Was Ihre Einwürfe verändert haben | Die Wirkung jedes Einwurfs |
-| Benutzte Annahmen | Was der Rat angenommen hat, ohne es zu wissen |
+| Annahmen, an denen es hängt | Was stimmen muss, damit die Empfehlung trägt, auch Unausgesprochenes |
 
 Die kleinen Quellenknöpfe springen an die Stelle im Gespräch, auf die sich ein
 Satz stützt.
+
+## Annahmen prüfen
+
+Oft kippt eine Empfehlung an einer Annahme, die niemand ausgesprochen hat. Der
+Vorsitz listet sie am Ende des Beschlusses auf, die wichtigste zuerst. Jede
+Annahme ist zunächst **offen** und rot markiert. Haben Sie sie geprüft, klicken
+Sie darauf: Sie wird **belegt** und tritt zurück. Ein zweiter Klick macht sie
+wieder offen. Die Kopfzeile zählt, wie viele noch offen sind, und die Startseite
+zeigt es bei der Sitzung an („2 Annahmen offen“).
+
+Stellt sich eine Annahme als falsch heraus, schreiben Sie das als neue
+Information in die Sitzung. Dann berät die Runde erneut.
+
+## Vorlesen
+
+Oben am Beschluss steht **Vorlesen**. Die Sprachausgabe Ihres Browsers liest
+Empfehlung, ersten Schritt, den Ausschlag, den Preis, das Risiko, das
+Minderheitsvotum und den Überprüfungstermin vor, mit kurzen Pausen zwischen den
+Abschnitten. Der Knopf heißt dann **Anhalten**. Es ist kein zusätzlicher Dienst
+nötig; welche deutsche Stimme erklingt, hängt von Ihrem System ab.
 
 ## Minderheitsvotum
 

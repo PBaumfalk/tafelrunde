@@ -13,8 +13,8 @@ Sie sind nicht nur Zuschauer. Unten in der Sitzung steht immer ein Eingabefeld.
 | Vertraulich | Eine Randbedingung, die mitzählen soll, aber im Beschluss nicht wörtlich zitiert wird | „Ich plane ohnehin, in zwei Jahren aufzuhören.“ |
 | Frage | Eine Frage an den Rat | „Was wäre, wenn ich nur ein Jahr zusage?“ |
 
-Links neben dem Feld wählen Sie den Adressaten: **An den Rat** oder ein
-einzelnes Mitglied. Ein Klick auf ein Porträt im Halbkreis wählt dieses
+Links neben dem Feld wählen Sie den Adressaten: **An die Runde** oder ein
+einzelnes Mitglied. Ein Klick auf ein Porträt am runden Tisch wählt dieses
 Mitglied ebenfalls aus.
 
 ## Was ein Einwurf bewirkt

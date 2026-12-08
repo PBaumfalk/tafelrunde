@@ -20,10 +20,26 @@ Abrechnung läuft dann über Ihr Claude-Konto.
 Beim Einberufen legen Sie fest:
 
 - **Höchstens Runden:** Standard 4, möglich 1 bis 8
-- **Kostenlimit in USD:** Standard 3, möglich 0,20 bis 20
+- **Kostenlimit in USD:** Standard 3, höchstens die Obergrenze aus der Einstellung
 
-Ab 85 Prozent des Kostenlimits beschließt der Vorsitz. „Vertiefen“ hebt das
-Rundenlimit um bis zu zwei Runden an.
+Darunter steht eine **Schätzung**, die sich mit jedem Mitglied und jeder Runde
+neu rechnet, zum Beispiel „Geschätzt 0,47 $ bis 1,34 $ für 10 bis 23
+Modellaufrufe“. Die untere Zahl gilt, wenn der Vorsitz nach einer Runde
+beschließt, die obere, wenn alle Runden ausgeschöpft werden. Liegt die obere
+über dem Limit, sagt der Hinweis, dass das Limit vorher greifen kann.
+
+Ab 85 Prozent des Kostenlimits beschließt der Vorsitz. Ist das Limit ganz
+erreicht, ruft Tafelrunde das Modell nicht mehr auf: Die Sitzung hält an. Nur
+ein noch ausstehender Beschluss darf das Limit einmal überschreiten, damit das
+Ausgegebene nicht verloren ist; ein Minderheitsvotum entfällt dann. Unter der
+angehaltenen Sitzung können Sie das Limit erhöhen und fortsetzen.
+„Vertiefen“ hebt das Rundenlimit um bis zu zwei Runden an.
+
+## Obergrenze in der Einstellung
+
+Auf der Seite **Einstellungen** legen Sie unter „Obergrenze je Sitzung“ fest, wie hoch
+das Kostenlimit beim Einberufen höchstens sein darf (Standard 20 $, möglich
+0,20 bis 100 $). Gespeichert wird sie in `data/settings.json` als `capUsd`.
 
 ## Wie lange der Rat streitet
 

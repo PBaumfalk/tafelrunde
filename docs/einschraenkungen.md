@@ -2,7 +2,7 @@
 
 - **Ein Nutzer.** Es gibt keine Konten. Wer den Server erreicht, sieht alle
   Sitzungen. Für mehrere Personen braucht es getrennte Instanzen mit eigenem
-  `JEDI_DATA_DIR`.
+  `TAFEL_DATA_DIR`.
 - **Sitzungen löschen** geht nur über die Datei in `data/sessions/`. Die API
   kennt `DELETE /api/sessions/<id>`, die Oberfläche hat dafür noch keinen Knopf.
 - **Siezen für alle.** Auch fiktive Figuren wie Ernie oder Pippi siezen. Ein
@@ -17,6 +17,13 @@
   sind nicht einzeln geprüft.
 - **Vibration** funktioniert nur auf Android. Safari unterstützt
   `navigator.vibrate` nicht.
-- **Ohne Internet kein Rat.** Das Modell läuft bei Anthropic.
+- **Ohne Internet kein Rat.** Das Modell läuft bei Anthropic, OpenAI oder Google.
 - **Kosten sind Schätzungen** nach Listenpreis. Beim Anbieter Claude Code
   rechnet Anthropic über das Claude-Konto ab.
+  Bei ChatGPT und Gemini ist der Betrag ein Richtwert nach Claude-Listenpreis;
+  das Abo des Anbieters zählt eigene Nutzungsgrenzen.
+- **ChatGPT und Gemini sind weniger erprobt als Claude.** Die Anweisungen wurden
+  mit Claude entwickelt. Gemini hält die Antwortform nicht von selbst ein; die
+  Tafelrunde prüft und fragt einmal nach. Mit Gemini lief bisher keine echte Beratung.
+- **Codex und Gemini CLI ändern sich schnell.** Neue Fassungen können Schalter
+  umbenennen. Die Tafelrunde versucht es dann einmal ohne die Sparschalter.

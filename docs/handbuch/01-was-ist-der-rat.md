@@ -1,6 +1,6 @@
 # 1 — Was ist der Rat?
 
-Jedi-Council ist ein Beirat, den Sie sich selbst zusammenstellen. Er berät Sie
+Tafelrunde ist ein Beirat, den Sie sich selbst zusammenstellen. Er berät Sie
 bei einer Entscheidung, bei der Sie nicht nur Ihrem eigenen Urteil trauen
 wollen: ein Mandat annehmen oder ablehnen, eine Stelle besetzen, ein Angebot
 prüfen, eine private Weichenstellung.

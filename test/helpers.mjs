@@ -4,7 +4,7 @@ import path from 'node:path';
 import { scriptedProvider } from '../lib/providers.mjs';
 
 export function tmpDir() {
-  return fs.mkdtempSync(path.join(os.tmpdir(), 'jedi-test-'));
+  return fs.mkdtempSync(path.join(os.tmpdir(), 'tafel-test-'));
 }
 
 // Ein einfacher, deterministischer Rat. opts steuert das Verhalten.
@@ -44,10 +44,14 @@ export function makeScript(opts = {}) {
           recommendation: 'Pilot mit fünf Akten und Sozialversicherungsfachangestelltenausbildungsprüfung.', decisive: { text: 'Prüfzeit', sources: [ev[0] || 'E1', 'E999'] },
           alternative: { option: 'Stelle', why_not: 'niemand bewirbt sich', sources: [] }, open_tradeoff: '', first_step: 'Akten wählen', defer: [],
           binding_resource: 'Prüfzeit', failure_risk: { text: 'Fehlende Bescheide', sources: [] }, would_change_mind: 'Prüfzeit > 1h/Akte',
-          experiment: { design: 'Fünf Akten', duration: '2 Wochen', success_criterion: '< 45 min' }, review: { when: 'in 4 Wochen', signals: ['Prüfzeit'] },
+          experiment: { design: 'Fünf Akten', duration: '2 Wochen', success_criterion: '< 45 min' }, review: { when: 'in 4 Wochen', in_days: 28, signals: ['Prüfzeit'] },
           assumptions: [], user_input_effect: { text: '', sources: [] }, minority_member: opts.minority === false ? '' : s.members[1].id, minority_gist: 'Akten unvollständig', confidence: 'mittel'
         };
       }
+      case 'cast':
+        return { reading: 'Es geht um Kapazität und Prüfzeit.', seats: [
+          { library_id: 'munger', contribution: 'Anreize prüfen' }, { library_id: 'vorsteherin', contribution: 'Ablauf im Büro' },
+          { library_id: '', name: 'Die Pilotleiterin', epithet: 'misst alles', lens: 'Messung', contribution: 'Versuch planen' }] };
       case 'minority':
         return { text: 'Ich bleibe skeptisch.', would_accept_if: 'Checkliste' };
       default:

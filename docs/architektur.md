@@ -7,7 +7,7 @@ Browser (Vanilla JS)                 Server (Node, node:http)                   
 ┌──────────────────────────┐  JSON  ┌───────────────────────────────────┐     ┌──────────────────┐
 │ Saal, Einberufen,        │───────▶│ API, Token, Origin-Prüfung        │────▶│ sessions/*.json  │
 │ Sitzung, Modell          │        │ Orchestrator (Schrittmaschine)    │     │ members.json     │
-│ SVG-Halbkreis, Fäden     │◀───────│ Prompts, Personas, Stimmen        │     │ councils.json    │
+│ SVG-Rundtisch, Fäden     │◀───────│ Prompts, Personas, Stimmen        │     │ councils.json    │
 └──────────────────────────┘  SSE   │ Provider: API │ claude -p │ Test  │     │ settings.json    │
                                     └────────────────┬──────────────────┘     └──────────────────┘
                                                      ▼
@@ -22,12 +22,27 @@ Ein Prozess, keine Datenbank, keine Build-Kette.
 server.mjs              HTTP, API, SSE, statische Dateien, Token
 lib/orchestrator.mjs    Schrittmaschine der Sitzung
 lib/prompts.mjs         Rollen, Hausregeln, Antwortschemata
-lib/providers.mjs       Anthropic API, Claude Code CLI, Testanbieter, Preise
-lib/personas.mjs        Urteilsprofile der 33 Figuren, Vorsitz, normalizeMember
+lib/providers.mjs       Anthropic API, Claude Code CLI, Testanbieter, Preise, Wahl und Wechsel zur Laufzeit
+lib/cli-providers.mjs   ChatGPT (über Codex) und Gemini (über die Gemini CLI), Anmeldestatus, Modelllisten, Anmeldung
+lib/personas.mjs        Startbesetzung (33 Figuren), Vorsitz, normalizeMember
+lib/figures/            467 weitere Figuren und Rollen, Profil und Stimme je Objekt
 lib/voices.mjs          Stimmen der Figuren: sound, world, sample, never
 lib/store.mjs           Dateiablage, atomare Schreibvorgänge
+lib/redact.mjs          Namen schützen: Platzhalter hinaus, Rückübersetzung lokal
+lib/estimate.mjs        Kostenschätzung vor dem Start
+lib/search.mjs          Volltextsuche über alle Beratungen
+lib/core.mjs            gemeinsame Regeln für Oberfläche, REST-API und MCP (Start, Einwurf, Befehl, Protokoll, Warten)
+lib/views.mjs           schlanke Darstellungen einer Beratung für Schnittstellen
+lib/v1.mjs              REST-API /api/v1
+lib/openapi.mjs         OpenAPI-3.1-Beschreibung
+lib/mcp.mjs             MCP-Server (JSON-RPC, Werkzeuge) unter /mcp
+lib/apikeys.mjs         API-Schlüssel (voll oder nur lesen), nur als SHA-256 gespeichert
+lib/webhooks.mjs        Benachrichtigungen bei Beschluss, Rückfrage, Anhalten; HMAC-signiert, einmal je Ereignis
+lib/themes.mjs          die neun Räume
+bin/tafelrunde-mcp.mjs  stdio-Brücke für Claude Desktop
 public/                 Oberfläche (index.html, app.js, app.css, icon.svg)
-public/portraits/       Porträts, Saal (chamber.jpg), Siegel (seal.jpg)
+public/portraits/       Porträts der Figuren und des Vorsitzes
+public/art/             Tischplatte, Saal, Pergament, Siegel (Higgsfield)
 examples/               Aufgezeichnete Beispielsitzung
 scripts/drive.mjs       Abnahmefahrer: führt ein Szenario über die API
 scripts/transcript.mjs  Protokollexport als Markdown, optional anonym
@@ -68,7 +83,7 @@ brechen:** Sie verhindert doppelte Beiträge nach einem Abbruch.
 | Personas | Urteilsprofil plus Stimme | Das Profil sagt, was eine Figur bemerkt. Die Stimme sagt, wie sie es sagt. Ohne Stimme klangen alle wie dieselbe Beratung |
 | Zitate | Ausgeschlossen, Stimmproben frei formuliert | Keine falschen Zitate realer Personen, keine Werkzitate |
 | Porträts | Gesichtslose Silhouetten, erzeugt mit Higgsfield | Keine Nachbildung realer Gesichter oder geschützter Designs |
-| Design | Eigener Ratssaal-Look, kein Baumfalk-UI | Ausdrücklicher Wunsch, eigene Handschrift |
+| Design | Runder Tisch von oben, Beschluss als Papier mit Siegel; neun Räume (Standard: Gewölbesaal bei Kerzenlicht), nur über CSS-Variablen unter `[data-theme]` und Bilder in `public/art/themes/`; Liste in `lib/themes.mjs`; kein Baumfalk-UI | Ausdrücklicher Wunsch, eigene Handschrift. Räume statt Hell und Dunkel; der Raum berührt die Beratung nicht |
 
 ## Prompt-Aufbau
 

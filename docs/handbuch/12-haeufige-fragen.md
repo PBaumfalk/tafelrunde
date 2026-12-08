@@ -16,7 +16,7 @@ bleibt trotzdem konkret.
 
 ### Ernie siezt mich. Warum?
 
-Jedi-Council siezt Sie durchgehend, auch aus dem Mund fiktiver Figuren.
+Tafelrunde siezt Sie durchgehend, auch aus dem Mund fiktiver Figuren.
 
 ### Warum fragt der Vorsitz zurück, statt einfach loszulegen?
 

@@ -2,14 +2,15 @@
 
 ![Sitzung](../screenshots/sitzung.png)
 
-## Der Halbkreis
+## Der runde Tisch
 
-Oben steht die eigentliche Entscheidung, darunter sitzt der Rat im Halbkreis.
-Jedes Mitglied hat ein Porträt und eine eigene Lichtfarbe. Der Vorsitz sitzt in
-der Mitte unten.
+Links sehen Sie den Tisch von oben, rechts den Verlauf. Über dem Verlauf steht
+die eigentliche Entscheidung. Jedes Mitglied hat einen Platz am Tisch, ein
+Porträt und eine eigene Lichtfarbe. Der Vorsitz ist das Messing-Medaillon in
+der Tischmitte. Ihr Platz ist immer unten: **Sie**.
 
-- Wer gerade spricht, leuchtet.
-- Ein Punkt am Porträt zeigt, dass jemand seine Haltung geändert hat.
+- Wer gerade spricht, leuchtet. Spricht der Vorsitz, glüht das Medaillon.
+- Ein Punkt am Porträt zeigt, dass jemand seine Meinung geändert hat.
 - Ein Klick auf ein Porträt spricht dieses Mitglied direkt an
   ([Kapitel 7](07-eingreifen.md)).
 
@@ -18,9 +19,9 @@ der Mitte unten.
 ![Antwortfäden](../screenshots/antwortfaeden.png)
 
 Jeder Beitrag, der auf einen anderen antwortet, zieht eine farbige Linie mit
-Pfeilspitze vom Sprecher zum Angesprochenen. Die Farbe ist die des Sprechers. Die
-jüngste Linie zeichnet sich live. Antwortet jemand Ihnen, erscheint unten der
-Knoten **Sie**.
+Pfeilspitze quer über den Tisch, vom Sprecher zum Angesprochenen. Die Farbe ist
+die des Sprechers. Die jüngste Linie zeichnet sich live. Antwortet jemand Ihnen,
+endet die Linie an Ihrem Platz unten.
 
 Im Verlauf hängt an jedem Beitrag:
 
@@ -30,14 +31,12 @@ Im Verlauf hängt an jedem Beitrag:
 Ein Klick auf die Antwortkarte oder einen Namen springt an die Stelle. Fahren Sie
 mit der Maus über einen Beitrag, leuchten seine Linie und sein Ziel auf.
 
-## Die Seitenleiste
+## Unter dem Tisch
 
 | Abschnitt | Inhalt |
 | --- | --- |
-| Die Entscheidung | Die verdichtete Frage |
-| Wer wem antwortet | Das ganze Gesprächsnetz als kleiner Halbkreis |
 | Strittig | Die Streitpunkte, offen oder geklärt, und wer gegen wen steht |
-| Haltungen | Die aktuelle Haltung jedes Mitglieds, mit Hinweis „hat umgedacht“ |
+| Meinungen | Die aktuelle Meinung jedes Mitglieds, mit Hinweis „hat umgedacht“ |
 | Vorschläge | Das Vorschlagsregister: aktiv, verworfen, zurückgezogen |
 | Verbrauch | Modellaufrufe und Kosten bisher |
 
@@ -46,14 +45,15 @@ Oben rechts stehen Runde und Kosten im Verhältnis zum Limit.
 ## Was die Beiträge zeigen
 
 Jeder Wortbeitrag nennt seine Art: widerspricht, stimmt unter Bedingung zu,
-ergänzt, revidiert. Darunter steht die **Haltung jetzt**. Ändert ein Mitglied
-seine Position, zeigt der Beitrag die alte und die neue Haltung mit Grund.
+ergänzt, revidiert. Darunter steht die **Meinung jetzt**. Ändert ein Mitglied
+seine Position, zeigt der Beitrag die alte und die neue Meinung mit Grund.
 Zieht es einen Vorschlag zurück, steht das ausdrücklich da.
 
 ## Auf dem Telefon
 
 ![Telefon](../screenshots/mobil.png)
 
-Auf schmalen Bildschirmen steht die Seitenleiste unter dem Verlauf. Auf
+Auf schmalen Bildschirmen steht der Tisch über dem Verlauf. Strittiges,
+Meinungen, Vorschläge und Verbrauch öffnen Sie über das Symbol oben rechts. Auf
 Android-Telefonen vibriert das Gerät kurz bei jedem neuen Beitrag und dreimal
 beim Beschluss. iPhones unterstützen das im Browser nicht.

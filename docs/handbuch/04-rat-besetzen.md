@@ -1,22 +1,41 @@
 # 4 — Den Rat besetzen
 
-![Rat einberufen](../screenshots/einberufen.png)
+![Tafel einberufen](../screenshots/einberufen.png)
 
-Die rechte Spalte der Seite **Rat einberufen** hat vier Reiter.
+Die rechte Spalte der Seite **Tafel einberufen** hat vier Reiter.
 
 ## Auswahl
 
-Hier stehen alle 33 kuratierten Figuren. Sie können
+Hier stehen alle 500 kuratierten Figuren. Darunter sind 176 Rollen aus Kanzlei, Unternehmen, IT-Unternehmen, Krankenhaus, Militär und dem persönlichen Umfeld (von der Seniorpartnerin über den Spieß bis zu Ihnen selbst mit 80) und 25 Menschen aus dem Jahr 2051. Unter „Rollen“ grenzen Sie mit der zweiten Leiste auf einen Bereich ein; „Zukunft“ zeigt die Menschen aus 2051. Was diese sagen, ist ein Szenario, keine Vorhersage. Sie können
 
 - nach Name oder Blickwinkel **suchen** („Risiko“, „Kunden“, „Zeit“),
-- nach Art **filtern**: Alle, Real, Fiktiv, Rollen, Unternehmer,
-- mit **Wie … urteilt** das Profil aufklappen. Dort steht, was die Figur früh
-  bemerkt, was sie überzeugt, was sie unterschätzt, wann sie umdenkt und wie sie
-  etwa klingt.
+- nach Art **filtern**: Alle, Favoriten, Historisch, Heute, Unternehmer,
+  Fiktiv, Kritisch, Rollen,
+- den **Steckbrief** öffnen: ein Klick auf Porträt, Namen oder „Steckbrief“.
 
 **Berufen** setzt die Figur an den Tisch, **Am Tisch** zeigt, dass sie schon
-sitzt. In der Mitte sehen Sie den Halbkreis mit allen Besetzten. Das ×
-neben einem Namen nimmt das Mitglied wieder vom Tisch.
+sitzt. In der Mitte sehen Sie den runden Tisch mit allen Besetzten. Ein Klick
+auf einen Namen unter dem Tisch öffnet den Steckbrief, das × daneben nimmt das
+Mitglied wieder vom Tisch.
+
+### Der Steckbrief
+
+Der Steckbrief zeigt eine Figur auf einem Blatt: Porträt, Art (historisch,
+zeitgenössisch, fiktiv, Unternehmer, kritische Stimme), Lebensdaten oder Werk
+und die Leitfrage, mit der sie jede Entscheidung prüft. Darunter steht, wie sie
+**urteilt** (was sie früh bemerkt, was sie überzeugt, was sie unterschätzt, wann
+sie umdenkt) und wie sie **klingt** (Sprechweise, Bilderwelt, eine frei
+formulierte Stimmprobe, was sie nie sagen würde). Bei realen Personen folgen die
+hinterlegten Positionen mit Werk und Jahr. Aus dem Steckbrief heraus können Sie
+die Figur berufen oder als Favorit merken. Esc oder ein Klick daneben schließt
+ihn.
+
+### Favoriten
+
+Der Stern bei einer Figur merkt sie als **Favorit** vor. Der Filter
+**Favoriten** zeigt nur diese Figuren, die Zahl daneben sagt, wie viele es
+sind. Favoriten speichert der Server in `data/settings.json`. Sie bleiben also
+auch erhalten, wenn Sie den Browser wechseln.
 
 ## Vorschlag
 
