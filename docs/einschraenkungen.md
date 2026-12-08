@@ -3,9 +3,8 @@
 - **Ein Nutzer.** Es gibt keine Konten. Wer den Server erreicht, sieht alle
   Sitzungen. Für mehrere Personen braucht es getrennte Instanzen mit eigenem
   `TAFEL_DATA_DIR`.
-- **Zugang im Netz nur mit Token.** Mit `HOST=0.0.0.0` und ohne `TAFEL_TOKEN`
-  startet der Server trotzdem und warnt nur. Dann ist er für jedes Gerät im Netz
-  offen.
+- **Ein Token für alle.** Im Netz schützt ein gemeinsames `TAFEL_TOKEN`. Wer es
+  kennt, sieht alle Sitzungen. Es gibt keine Konten und keine Rechte je Person.
 - **Siezen für alle.** Auch fiktive Figuren wie Ernie oder Pippi siezen. Ein
   Duzen ist nicht vorgesehen.
 - **Alte Sitzungen** behalten die Profile vom Zeitpunkt ihres Starts. Neue

@@ -101,8 +101,8 @@ HOST=0.0.0.0 TAFEL_TOKEN=ein-langes-geheimnis npm start
 ```
 
 Auf dem Telefon öffnen Sie einmal `http://<rechner-ip>:4747/?token=ein-langes-geheimnis`.
-Danach merkt sich der Browser den Zugang. Ohne `TAFEL_TOKEN` wäre der Server für
-jedes Gerät im Netz offen.
+Danach merkt sich der Browser den Zugang. Ohne `TAFEL_TOKEN` startet der Server
+im Netz nicht.
 </details>
 
 <details>

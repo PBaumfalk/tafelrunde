@@ -83,8 +83,9 @@ an das Modell und steht in der Sitzungsdatei.
 ## Zugriff von außen
 
 Standardmäßig hört der Server nur auf `127.0.0.1`. Andere Geräte erreichen ihn
-nur, wenn Sie `HOST` ändern. Setzen Sie dann unbedingt `TAFEL_TOKEN`: Ohne
-Token warnt der Server nur und lässt jedes Gerät im Netz zu. Anfragen von fremden
+nur, wenn Sie `HOST` ändern, und dann nur mit `TAFEL_TOKEN`. Ohne Token
+startet der Server nicht und weist jede Anfrage ab, die nicht vom eigenen
+Rechner kommt. Anfragen von fremden
 Websites weist der Server ab.
 
 ---

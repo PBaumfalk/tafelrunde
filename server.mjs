@@ -411,6 +411,12 @@ export function createApp({ dataDir = (process.env.TAFEL_DATA_DIR || process.env
         return;
       }
     }
+    // Ohne Token nur vom eigenen Rechner: schützt auch, falls der Server
+    // anders als über `npm start` an eine Netzwerkadresse gebunden wird.
+    if (!token && !isLoopback(req.socket.remoteAddress)) {
+      res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
+      return res.end('Zugriff aus dem Netz nur mit TAFEL_TOKEN. Siehe Handbuch, Kapitel 2.');
+    }
     if (token) {
       const cookieOk = (req.headers.cookie || '').split(';').some((c) => c.trim() === `jc_token=${token}`);
       if (url.searchParams.get('token') === token) {
@@ -461,13 +467,29 @@ function readBody(req) {
   });
 }
 
+const LOOPBACK_HOSTS = new Set(['127.0.0.1', 'localhost', '::1']);
+export function isLoopback(addr) {
+  const a = String(addr || '').replace(/^::ffff:/, '');
+  return a === '::1' || a === 'localhost' || /^127\./.test(a);
+}
+
+/** Startfehler, wenn der Server im Netz erreichbar wäre, aber kein Token gesetzt ist. */
+export function checkExposure(env = process.env) {
+  const host = env.HOST || '127.0.0.1';
+  if (LOOPBACK_HOSTS.has(host) || /^127\./.test(host)) return null;
+  if (env.TAFEL_TOKEN || env.JEDI_TOKEN) return null;
+  return `HOST=${host} macht die Tafelrunde im Netz erreichbar. Bitte zusätzlich TAFEL_TOKEN setzen, z. B.\n  HOST=${host} TAFEL_TOKEN=ein-langes-geheimnis npm start`;
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const exposure = checkExposure();
+  if (exposure) {
+    console.error(`Abbruch: ${exposure}`);
+    process.exit(1);
+  }
   const { server, provider } = createApp();
   const port = Number(process.env.PORT) || 4747;
   const host = process.env.HOST || '127.0.0.1';
-  if (host !== '127.0.0.1' && host !== 'localhost' && !(process.env.TAFEL_TOKEN || process.env.JEDI_TOKEN)) {
-    console.warn('Warnung: Server ist im Netzwerk erreichbar, aber TAFEL_TOKEN ist nicht gesetzt.');
-  }
   server.listen(port, host, () => {
     console.log(`Tafelrunde läuft auf http://${host === '0.0.0.0' ? 'localhost' : host}:${port}`);
     console.log(`Modellanbieter: ${provider.label}${provider.model ? ` (${provider.model})` : ''}`);

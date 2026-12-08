@@ -133,9 +133,9 @@ HOST=0.0.0.0 TAFEL_TOKEN=ein-langes-geheimnis npm start
 Auf dem Telefon öffnen Sie einmal `http://<rechner-ip>:4747/?token=ein-langes-geheimnis`.
 Der Browser merkt sich den Zugang für ein Jahr.
 
-> **Wichtig:** Setzen Sie bei `HOST=0.0.0.0` immer `TAFEL_TOKEN`. Ohne Token
-> startet der Server trotzdem und warnt nur im Terminal. Dann kann jedes Gerät
-> im WLAN Ihre Sitzungen lesen.
+Ohne `TAFEL_TOKEN` startet der Server mit `HOST=0.0.0.0` nicht und meldet
+„Abbruch: … Bitte zusätzlich TAFEL_TOKEN setzen“. Anfragen aus dem Netz ohne
+Token weist er mit „Zugriff aus dem Netz nur mit TAFEL_TOKEN“ ab.
 
 ## Aktualisieren
 

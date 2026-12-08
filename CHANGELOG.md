@@ -3,6 +3,18 @@
 Alle nennenswerten Änderungen an Tafelrunde (bis 1.0.0: Jedi-Council).
 Versionen folgen [Semantic Versioning](https://semver.org/lang/de/).
 
+## [2.4.2] – 2026-12-08
+
+### Sicherheit
+- Ohne `TAFEL_TOKEN` startet der Server nicht mehr, wenn `HOST` eine
+  Netzadresse ist (vorher nur eine Warnung, die Oberfläche war dann für jedes
+  Gerät im Netz offen)
+- Zusätzlich weist der Server ohne Token jede Anfrage an die Oberfläche ab, die
+  nicht vom eigenen Rechner kommt (403), auch wenn `createApp()` anders
+  eingebunden wird. `/api/v1` und `/mcp` bleiben wie bisher durch API-Schlüssel
+  geschützt
+- Tests: `test/unit/security.test.mjs`
+
 ## [2.4.1] – 2026-12-08
 
 ### Dokumentation

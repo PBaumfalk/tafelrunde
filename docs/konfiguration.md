@@ -14,7 +14,7 @@ Datei `.env` im Projektordner, falls vorhanden.
 | `TAFEL_GEMINI_BIN` | gefunden | Pfad zur Gemini CLI (fnm-Standard, Homebrew, `/usr/local/bin`, PATH) |
 | `GEMINI_API_KEY` | – | Schlüssel für Gemini statt Google-Anmeldung. Gehört in `.env` |
 | `PORT` | `4747` | Port |
-| `HOST` | `127.0.0.1` | Adresse. Für alles außer lokal `TAFEL_TOKEN` setzen: Ohne Token warnt der Server nur und ist im Netz offen |
+| `HOST` | `127.0.0.1` | Adresse. Alles außer lokal verlangt `TAFEL_TOKEN`, sonst startet der Server nicht |
 | `TAFEL_TOKEN` | – | Zugangstoken. Aufruf einmal mit `/?token=…`, danach Cookie für ein Jahr |
 | `TAFEL_DATA_DIR` | `data/` | Ablage von Sitzungen, eigenen Mitgliedern, Beiräten und Einstellungen |
 

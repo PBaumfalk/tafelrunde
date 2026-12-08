@@ -73,8 +73,9 @@ oder einen Rechner im Büro:
 HOST=0.0.0.0 TAFEL_TOKEN=ein-langes-zufälliges-geheimnis npm start
 ```
 
-- Setzen Sie immer `TAFEL_TOKEN`. Ohne Token startet der Server zwar, warnt
-  aber nur und ist dann für jedes Gerät im Netz offen, mit allen Sitzungen.
+- Ohne `TAFEL_TOKEN` startet der Server mit einer Netzadresse nicht (Exit-Code 1).
+  Wird `createApp()` anders eingebunden, weist er ohne Token jede Anfrage an
+  die Oberfläche ab, die nicht von `127.0.0.1` oder `::1` kommt (403).
 - Der erste Aufruf braucht `/?token=…`. Danach setzt der Server ein Cookie für
   ein Jahr.
 - Anfragen von fremden Websites weist der Server ab.
@@ -137,6 +138,7 @@ Modellanbieter: Claude Code (lokal angemeldet) (claude-opus-5-5)
 | Meldung oder Zeichen | Ursache | Abhilfe |
 | --- | --- | --- |
 | „Kein Modell eingerichtet – nur die Beispielsitzung ist verfügbar“ | Weder Schlüssel noch angemeldetes Claude Code gefunden, keine Wahl gespeichert | Modell unter **Einstellungen → Modell** wählen ([Kapitel 2](02-installation.md)) |
+| „Abbruch: HOST=… macht die Tafelrunde im Netz erreichbar“ | `HOST` ist gesetzt, `TAFEL_TOKEN` fehlt | `TAFEL_TOKEN` setzen |
 | `EADDRINUSE` | Port 4747 ist belegt, meist läuft schon eine Tafelrunde | Alte Instanz beenden oder `PORT=4748` |
 | Sitzung zeigt „Unterbrochen“ | Server wurde während eines Aufrufs beendet | **Fortsetzen** |
 | Anbieter-Karte „Nicht angemeldet“ trotz Anmeldung | Der Server sieht einen anderen `PATH` als Ihr Terminal | Pfad über `TAFEL_*_BIN` setzen |
